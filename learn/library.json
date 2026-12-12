@@ -4,5 +4,10 @@
  "note": "",
  "icon": "menu_book",
  "items": [],
- "books": []
+ "books": [
+  {
+   "title": "أول مرة أصلي",
+   "url": "https://github.com/ze9ab/habboob.app/blob/main/learn/asly.pdf"
+  }
+ ]
 }
